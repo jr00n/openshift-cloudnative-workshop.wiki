@@ -1,3 +1,4 @@
+## Getting Started with OpenShift
 In this lab you will get familiar with the OpenShift CLI and OpenShift Web Console and get ready for the workshop.
 
 Prerequisites
