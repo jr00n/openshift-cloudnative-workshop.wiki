@@ -1,3 +1,3 @@
 Welcome to the Cloud Native Workshop with OpenShift speciale made for the Meetup organised by Quintor and the Belastingdienst. 
 
-[1. Getting started](https://github.com/jr00n/openshift-cloudnative-workshop/wiki/1.-Getting-Started-with-OpenShift)
+[1. Getting started with OpenShift](https://github.com/jr00n/openshift-cloudnative-workshop/wiki/1.-Getting-Started-with-OpenShift)
