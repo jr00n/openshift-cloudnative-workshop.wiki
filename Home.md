@@ -1,4 +1,4 @@
-Welcome to the Cloud Native Workshop with OpenShift made for the Meetup organised by Quintor and the Belastingdienst. 
+Welcome to the Cloud Native Dev Workshop with OpenShift made for the Meetup organised by Quintor and the Belastingdienst. 
 
 [1. Getting started with OpenShift](https://github.com/jr00n/openshift-cloudnative-workshop/wiki/1.-Getting-Started-with-OpenShift)  
 [2.Enterprise Microservices with WildFly Swarm](https://github.com/jr00n/openshift-cloudnative-workshop/wiki/2.Enterprise-Microservices-with-WildFly-Swarm)  
