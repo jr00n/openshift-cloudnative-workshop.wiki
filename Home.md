@@ -2,4 +2,5 @@ Welcome to the Cloud Native Workshop with OpenShift speciale made for the Meetup
 
 [1. Getting started with OpenShift](https://github.com/jr00n/openshift-cloudnative-workshop/wiki/1.-Getting-Started-with-OpenShift)  
 [2.Enterprise Microservices with WildFly Swarm](https://github.com/jr00n/openshift-cloudnative-workshop/wiki/2.Enterprise-Microservices-with-WildFly-Swarm)  
-[3. Microservices with Spring Boot](https://github.com/jr00n/openshift-cloudnative-workshop/wiki/3.-Microservices-with-Spring-Boot)
+[3. Microservices with Spring Boot](https://github.com/jr00n/openshift-cloudnative-workshop/wiki/3.-Microservices-with-Spring-Boot)  
+[4. Reactive Microservices with Eclipse Vert.x]()
