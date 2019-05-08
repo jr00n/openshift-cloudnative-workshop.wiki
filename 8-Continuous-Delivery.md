@@ -228,7 +228,7 @@ Copy the GitHub webhook url which you will need in the next steps.
 
 Go to GitHub and your **inventory-wildfly-swarm** Git repository, then click on **Settings**.
 
-![GitHub Settings]({% image_path cd-github-settings-link.png %}){:width="900px"}
+![GitHub Settings](images/cd-github-settings-link.png)
 
 On the left menu, click on **Webhooks** and then on **Add webhook** button. Enter your password 
 once more if you are ask to do so.
